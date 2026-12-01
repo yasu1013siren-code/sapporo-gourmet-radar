@@ -95,38 +95,51 @@
       "selection": "matched article thumbnail",
       "local_image": "assets/photos/1ad0c8d187c8dbb1d62f.webp",
       "cached_at": "2026-11-26T12:51:31.573804+09:00"
+    },
+    {
+      "name": "GINZAグローバルスタイル PREMIUM sitatte札幌店",
+      "url": "https://sapporo-sokuho.com/archives/post-114917.html",
+      "image": "https://sapporo-sokuho.com/wp-content/uploads/1000014069.jpg",
+      "alt": "GINZAグローバルスタイル PREMIUM sitatte札幌店の紹介記事掲載写真",
+      "source": "札幌速報",
+      "official": false,
+      "checked_at": "2026-12-01",
+      "selection": "matched article thumbnail",
+      "local_image": "assets/photos/fac9fa432431c1de29bd.webp",
+      "cached_at": "2026-12-01T19:19:00.294108+09:00"
     }
   ],
-  "last_run": "2026-11-30T12:02:42.773162+09:00",
+  "last_run": "2026-12-01T19:18:53.196763+09:00",
   "report": {
-    "attempted_at": "2026-11-30T12:02:42.773162+09:00",
-    "added": [],
+    "attempted_at": "2026-12-01T19:18:53.196763+09:00",
+    "added": [
+      "GINZAグローバルスタイル PREMIUM sitatte札幌店"
+    ],
     "failures": [],
     "skipped": [
       "おすすめ屋 すすきの店",
-      "炭火やBB 南郷13丁目店",
       "全席個室 蒸しと酒 みちる 札幌駅前店",
       "YOGURT WORLD COCONO SUSUKINO店",
       "ノースコンチネント 赤レンガ店",
-      "Baristart Coffee Under Construction",
-      "すすきの横丁居酒屋",
       "オリーブの丘 札幌新琴似店",
       "オリーブの丘 札幌西町店",
-      "Hachinohe Lover",
-      "銀だこハイボール酒場 北24条店",
       "蝦夷の雫とアテ PAIRING × HOKKAIDO",
       "酒とおばんざい もりおか家",
       "Q ",
       "おでんトさかな しのや～SHINOYA～ すすきの店",
       "宮の森珈琲 札幌リンクタワーカフェ",
       "Matsu Grill & Bar",
-      "居酒屋 ふる里 赤れんが南店",
       "金のしずく",
       "大衆ぎょうざ倶楽部 餃夢中 南5条店",
       "すし うかい",
       "味噌ラーメン 麹",
       "喫茶 余白",
-      "OKAGE"
+      "OKAGE",
+      "Myオムレツ食堂",
+      "鮨 炉端居酒屋 海鮮劇場",
+      "炭火焼肉ホルモン札幌苑",
+      "カルディコーヒーファム 新さっぽろサンピアザ店",
+      "ともえ鮨"
     ]
   }
 }
