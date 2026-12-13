@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-12T20:36:08.803202+09:00",
+  "attempted_at": "2026-12-13T18:21:31.519162+09:00",
   "sources": [
     {
       "source": "sapporo-inshoku（原記事再確認）",
@@ -32,15 +32,11 @@
     },
     {
       "source": "札幌三越",
-      "ok": false,
-      "error": "HTTPError",
-      "error_detail": "403 Client Error: Forbidden for url: https://www.mitsukoshi.mistore.jp/sapporo.html"
+      "ok": true
     },
     {
       "source": "丸井今井",
-      "ok": false,
-      "error": "HTTPError",
-      "error_detail": "403 Client Error: Forbidden for url: https://www.maruiimai.mistore.jp/sapporo.html"
+      "ok": true
     },
     {
       "source": "サッポロファクトリー",
@@ -60,22 +56,18 @@
     },
     {
       "source": "札幌三越 食品ニュース",
-      "ok": false,
-      "error": "HTTPError",
-      "error_detail": "403 Client Error: Forbidden for url: https://www.mitsukoshi.mistore.jp/sapporo/shops/foods/foods/shopnews_list.html"
+      "ok": true
     },
     {
       "source": "丸井今井 食品催事",
-      "ok": false,
-      "error": "HTTPError",
-      "error_detail": "403 Client Error: Forbidden for url: https://www.maruiimai.mistore.jp/sapporo/event_calendar.html"
+      "ok": true
     },
     {
       "source": "クラシェ 食品出店",
       "ok": true
     }
   ],
-  "successful_sources": 12,
+  "successful_sources": 16,
   "accepted_details": 19,
-  "pending": 107
+  "pending": 115
 }
