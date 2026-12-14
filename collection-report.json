@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-13T18:21:31.519162+09:00",
+  "attempted_at": "2026-12-14T18:45:28.749024+09:00",
   "sources": [
     {
       "source": "sapporo-inshoku（原記事再確認）",
@@ -20,7 +20,9 @@
     },
     {
       "source": "札幌ショップス",
-      "ok": true
+      "ok": false,
+      "error": "ConnectTimeout",
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9bc2ae0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "source": "北3条広場",
@@ -44,7 +46,9 @@
     },
     {
       "source": "焼き芋テラス",
-      "ok": true
+      "ok": false,
+      "error": "ConnectTimeout",
+      "error_detail": "HTTPSConnectionPool(host='sapporo-yakiimoterrace.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sapporo-yakiimoterrace.com', port=443) at 0x719dd9be9010>, 'Connection to sapporo-yakiimoterrace.com timed out. (connect timeout=15)'))"
     },
     {
       "source": "大丸札幌 食品催事",
@@ -67,7 +71,7 @@
       "ok": true
     }
   ],
-  "successful_sources": 16,
-  "accepted_details": 19,
-  "pending": 115
+  "successful_sources": 14,
+  "accepted_details": 9,
+  "pending": 103
 }

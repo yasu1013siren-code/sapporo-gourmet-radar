@@ -167,31 +167,94 @@
       "selection": "matched article thumbnail",
       "local_image": "assets/photos/9436dd224e5b0cc1b266.webp",
       "cached_at": "2026-12-04T06:16:54.392620+09:00"
+    },
+    {
+      "name": "札幌かに横丁",
+      "url": "https://sapporo-sokuho.com/archives/post-116860.html",
+      "image": "https://sapporo-sokuho.com/wp-content/uploads/1000014508.jpg",
+      "alt": "札幌かに横丁の紹介記事掲載写真",
+      "source": "札幌速報",
+      "official": false,
+      "checked_at": "2026-12-14",
+      "selection": "matched article thumbnail",
+      "local_image": "assets/photos/6026832087803266d643.webp",
+      "cached_at": "2026-12-14T18:54:56.646516+09:00"
     }
   ],
-  "last_run": "2026-12-13T18:22:29.980585+09:00",
+  "last_run": "2026-12-14T18:54:39.219029+09:00",
   "report": {
-    "attempted_at": "2026-12-13T18:22:29.980585+09:00",
-    "added": [],
-    "failures": [],
+    "attempted_at": "2026-12-14T18:54:39.219029+09:00",
+    "added": [
+      "札幌かに横丁"
+    ],
+    "failures": [
+      {
+        "name": "全席個室 蒸しと酒 みちる 札幌駅前店",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "YOGURT WORLD COCONO SUSUKINO店",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "オリーブの丘 札幌新琴似店",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "酒とおばんざい もりおか家",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "おでんトさかな しのや～SHINOYA～ すすきの店",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "喫茶 余白",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "OKAGE",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "鮨 炉端居酒屋 海鮮劇場",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "炭火焼肉ホルモン札幌苑",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "ともえ鮨",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "北翠 札幌駅前店",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "札幌ラーメン 葉隠 アピア店",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "濃厚豚骨ラーメン 麺屋ひろ 札幌すすきの店",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "喫茶オニヤンマ",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "THREE",
+        "error": "ConnectTimeout"
+      },
+      {
+        "name": "函館旬花 ブランチ札幌月寒店",
+        "error": "ConnectTimeout"
+      }
+    ],
     "skipped": [
-      "全席個室 蒸しと酒 みちる 札幌駅前店",
-      "YOGURT WORLD COCONO SUSUKINO店",
-      "オリーブの丘 札幌新琴似店",
-      "酒とおばんざい もりおか家",
-      "おでんトさかな しのや～SHINOYA～ すすきの店",
-      "喫茶 余白",
-      "OKAGE",
-      "鮨 炉端居酒屋 海鮮劇場",
-      "炭火焼肉ホルモン札幌苑",
-      "カルディコーヒーファム 新さっぽろサンピアザ店",
-      "ともえ鮨",
-      "北翠 札幌駅前店",
-      "札幌ラーメン 葉隠 アピア店",
-      "濃厚豚骨ラーメン 麺屋ひろ 札幌すすきの店",
-      "喫茶オニヤンマ",
-      "THREE",
-      "函館旬花 ブランチ札幌月寒店"
+      "カルディコーヒーファム 新さっぽろサンピアザ店"
     ]
   }
 }
