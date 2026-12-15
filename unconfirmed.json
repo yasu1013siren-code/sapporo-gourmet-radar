@@ -1,667 +1,695 @@
 {
-  "checked_at": "2026-12-14T18:45:28.749024+09:00",
+  "checked_at": "2026-12-16T00:51:10.963839+09:00",
   "items": [
     {
       "name": "刺身198円！月寒中央駅前に鮮魚が安い居酒屋「ひゃくや 月寒中央駅前店」12/1オープン！",
       "url": "https://satsutter.com/posts/news/34829.html",
       "source": "サツッター・新店舗",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "掲載期間外・閉店済み"
     },
     {
       "name": "【札幌】2026年10月にオープンするお店",
       "url": "https://sapporo-list.info/open/october-open",
       "source": "札幌リスト",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "現在、メンテナンス中です。",
       "url": "https://mrs.living.jp/sapporo/newopen",
       "source": "リビング札幌",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "たぬドンダイニングの『布袋点心舗 弁財天』が10月24日をもって閉店",
       "url": "https://sapporo-sokuho.com/archives/post-112756.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "掲載期間外・閉店済み"
     },
     {
       "name": "閉店情報 – category –",
       "url": "https://sapporo-sokuho.com/archives/category/開店・閉店/閉店情報",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/choioden_sapporo-sumikawa",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/choioden_sapporo-sumikawa (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ee2390>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/choioden_sapporo-sumikawa (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd44c6bd0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "name": "海鮮居酒屋うおっとの3号店『北海道海鮮 個室居酒屋 うおっと 魚人 札幌駅北口店』が10月14日オープン！",
       "url": "https://sapporo-sokuho.com/archives/post-113509.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "掲載期間外・閉店済み"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/osusumeya_susukino",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/osusumeya_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ee2c60>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/osusumeya_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd48182c0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/shiroishi/open-close/sumibiyabb_nango13",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /shiroishi/open-close/sumibiyabb_nango13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0c87d70>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /shiroishi/open-close/sumibiyabb_nango13 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd47802c0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/michiru-dkdining-sapporo",
       "source": "札幌ショップス・中央区",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/michiru-dkdining-sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ccfef0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/michiru-dkdining-sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7a2d610>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/yogurtworld_coconosusukino",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/yogurtworld_coconosusukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dda0aa450>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/yogurtworld_coconosusukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4317b00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/northcontinent",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/northcontinent (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9462de0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/northcontinent (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd475ce00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/baristartcoffee",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/baristartcoffee (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ee2b40>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/baristartcoffee (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd453d010>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/susukino-yokocho-izakaya",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/susukino-yokocho-izakaya (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ee2780>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/susukino-yokocho-izakaya (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd46014f0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/teppan-hamburg-yoshidaya_sapporo",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/teppan-hamburg-yoshidaya_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd8197740>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/teppan-hamburg-yoshidaya_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd43174a0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/soba-bar-fukuchan",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/soba-bar-fukuchan (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ccf770>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/soba-bar-fukuchan (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4316f90>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/hyakusetsufuto_20260924",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/hyakusetsufuto_20260924 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9461ee0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/hyakusetsufuto_20260924 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd475ce30>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/olivenooka_sinkotoni",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/olivenooka_sinkotoni (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd95bddf0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/olivenooka_sinkotoni (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4943260>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/yakiniku-anan_sapporo-shinoro",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/yakiniku-anan_sapporo-shinoro (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bdcb90>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/yakiniku-anan_sapporo-shinoro (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4317140>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "name": "【新店】札幌市白石区に『海鮮酒場 海の灯』が2026年9月26日(土)よりオープン！",
       "url": "https://chamonix-cakes.com/kaiten-abd9hfmopqtpsr2bno",
       "source": "札幌開店閉店インフォ",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "掲載期間外・閉店済み"
     },
     {
       "url": "https://www.shopship.jp/toyohira/open-close/nounours_cafe",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/nounours_cafe (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bdd400>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/nounours_cafe (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd43fb6b0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/olivenooka_sapporo-nishimachi",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/olivenooka_sapporo-nishimachi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bde540>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/olivenooka_sapporo-nishimachi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd43fbf20>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/lemonbakery_kotoni",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/lemonbakery_kotoni (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0cf81a0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/lemonbakery_kotoni (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4224f50>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/kiyota/open-close/yagien-softcream-coffee",
       "source": "札幌ショップス・開店閉店",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /kiyota/open-close/yagien-softcream-coffee (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ccf9b0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /kiyota/open-close/yagien-softcream-coffee (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd475cd40>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/hachinohelover",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/hachinohelover (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9d0ede0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/hachinohelover (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd43412e0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/5-hundred_sapporo",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/5-hundred_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bdf350>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/5-hundred_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4316f00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/sprout_coffeeroastery_sapporo",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/sprout_coffeeroastery_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bde990>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/sprout_coffeeroastery_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd453ce00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/eishin1830",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/eishin1830 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bdd7c0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/eishin1830 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4225190>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/izakaya_nigou",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/izakaya_nigou (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bde240>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/izakaya_nigou (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4224860>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/lungocarnival-kiwame",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/lungocarnival-kiwame (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0ccf980>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/lungocarnival-kiwame (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4224560>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/pu-rimona",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/pu-rimona (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bdcf50>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/pu-rimona (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7a68da0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/toyohira/open-close/sennichisoba",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/sennichisoba (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bdf5c0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/sennichisoba (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd475cce0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/nomitei-sapporo-nishi11",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/nomitei-sapporo-nishi11 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0cceff0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/nomitei-sapporo-nishi11 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd84ac320>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/gindaco_highball_kita24jo",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/gindaco_highball_kita24jo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0b17b30>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/gindaco_highball_kita24jo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7a2f1a0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/odori/open-close/pairingx_hokkaido",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /odori/open-close/pairingx_hokkaido (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bdca40>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /odori/open-close/pairingx_hokkaido (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd43fb4a0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "name": "現在、メンテナンス中です。",
       "url": "https://mrs.living.jp/sapporo/newopen/article/6936697",
       "source": "リビング札幌",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/moriokake_2026",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/moriokake_2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0a05f10>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/moriokake_2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4224560>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/qmen_sapporo",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/qmen_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0a067e0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/qmen_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd42276e0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/odentosakana-shinoya_susukino",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/odentosakana-shinoya_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd8197b00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/odentosakana-shinoya_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4227f20>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/toyohira/open-close/hyakuya_sapporo-hiragishi",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/hyakuya_sapporo-hiragishi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0a06f60>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/hyakuya_sapporo-hiragishi (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4942c00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/miyanomori-coffee_linktower",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/miyanomori-coffee_linktower (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0efa1e0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/miyanomori-coffee_linktower (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4250620>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/matsu-grill-bar_sapporo",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/matsu-grill-bar_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd943fd10>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/matsu-grill-bar_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4250e90>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/furusato-akarenga",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/furusato-akarenga (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9274e90>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/furusato-akarenga (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4224530>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/kinnoshizuku_susukino",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/kinnoshizuku_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0b14890>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/kinnoshizuku_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4224d10>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "name": "現在、メンテナンス中です。",
       "url": "https://mrs.living.jp/sapporo/town_gourmet/reporter/6998061?utm_source=ranking",
       "source": "リビング札幌",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/mitsucado_maruyama",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/mitsucado_maruyama (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0cfba40>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/mitsucado_maruyama (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd435a2a0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/gyomuchu-minami5",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/gyomuchu-minami5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0cfaf60>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/gyomuchu-minami5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4225760>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/sushi-ukai_susukino",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/sushi-ukai_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0cfa900>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/sushi-ukai_susukino (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4224920>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/misoramen_miki_sapporo",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/misoramen_miki_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0cfb4d0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/misoramen_miki_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd435b350>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "name": "札幌場外市場に海鮮パフェ専門店『漣〜SAZANAMI〜』がオープン！",
       "url": "https://sapporo-sokuho.com/archives/post-114964.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "掲載期間外・閉店済み"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/kissa__yohaku",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/kissa__yohaku (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9274080>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/kissa__yohaku (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7e025a0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/okagesan_wine",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/okagesan_wine (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0b15e20>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/okagesan_wine (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7e02780>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/atsubetsu/open-close/my_omuretsu_shokudou",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /atsubetsu/open-close/my_omuretsu_shokudou (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0b152e0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /atsubetsu/open-close/my_omuretsu_shokudou (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7e03350>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/sushi_robata_kaisen",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/sushi_robata_kaisen (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd95bddc0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/sushi_robata_kaisen (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7e019d0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "name": "オーダースーツ専門店『GINZAグローバルスタイル PREMIUM sitatte札幌店』が10月30日グランドオープン！",
       "url": "https://sapporo-sokuho.com/archives/post-114917.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "掲載期間外・閉店済み"
     },
     {
       "url": "https://www.shopship.jp/kiyota/open-close/ramen_296",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /kiyota/open-close/ramen_296 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bc14f0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /kiyota/open-close/ramen_296 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd8358c80>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/sapporoen_yakiniku",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/sapporoen_yakiniku (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd0bc1dc0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/sapporoen_yakiniku (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd7e019d0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/tomoe-sushi_tanuki",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/tomoe-sushi_tanuki (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9274bc0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/tomoe-sushi_tanuki (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd8359490>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/odori/open-close/oreryu414_730_yamadahorumon",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /odori/open-close/oreryu414_730_yamadahorumon (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd95bda00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /odori/open-close/oreryu414_730_yamadahorumon (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd8359d00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/hookusui_sapporo",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/hookusui_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd81d3a40>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/hookusui_sapporo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4816840>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/hagakure_sapporo-apia",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/hagakure_sapporo-apia (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd98def00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/hagakure_sapporo-apia (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4817140>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/susukino/open-close/hiro-susukino-ramen",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/hiro-susukino-ramen (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd98df7d0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /susukino/open-close/hiro-susukino-ramen (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4782ab0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/kissa-blondy_roastery",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/kissa-blondy_roastery (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd98dee70>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/kissa-blondy_roastery (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd842b4d0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/odori/open-close/kissa_oniyanma",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /odori/open-close/kissa_oniyanma (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd81d3ec0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /odori/open-close/kissa_oniyanma (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd80871a0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/cq_seek_you",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/cq_seek_you (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd99bb290>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/cq_seek_you (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd842bef0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/toyohira/open-close/three_cafe3",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/three_cafe3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd99bbfe0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/three_cafe3 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd46940b0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/sapporo/open-close/eureka_souen",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/eureka_souen (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9277470>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /sapporo/open-close/eureka_souen (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd4315df0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/kiyota/open-close/captain_ramen_kiyota",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /kiyota/open-close/captain_ramen_kiyota (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9d60590>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /kiyota/open-close/captain_ramen_kiyota (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd47a33e0>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "url": "https://www.shopship.jp/toyohira/open-close/tsukisamu_shunka",
       "source": "札幌ショップス",
       "reason": "ConnectTimeout",
-      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/tsukisamu_shunka (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x719dd9b16480>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
+      "error_detail": "HTTPSConnectionPool(host='www.shopship.jp', port=443): Max retries exceeded with url: /toyohira/open-close/tsukisamu_shunka (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.shopship.jp', port=443) at 0x725cd45f2f00>, 'Connection to www.shopship.jp timed out. (connect timeout=15)'))"
     },
     {
       "name": "札幌にオープンするお店の開店情報まとめ",
       "url": "https://sapporo-list.info/open",
       "source": "札幌リスト",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
-      "name": "札幌のお菓子情報まとめ | 札幌リスト",
-      "url": "https://sapporo-list.info/shop-cat/okashi",
+      "name": "【ビーバーダム珈琲焙煎所】北区新琴似にコーヒー焙煎所がオープン！",
+      "url": "https://sapporo-list.info/shop/beaverdam-coffee-roastery",
       "source": "札幌リスト",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
+      "reason": "店名・所在地・実施日を確定できない"
+    },
+    {
+      "name": "札幌のコーヒー情報まとめ | 札幌リスト",
+      "url": "https://sapporo-list.info/shop-cat/coffee",
+      "source": "札幌リスト",
+      "first_seen": "2026-12-16",
+      "reason": "店名・所在地・実施日を確定できない"
+    },
+    {
+      "name": "【道助商店nikonikoアンパン道路店】豊平区に“幸せのだしカフェ”がオープン！",
+      "url": "https://sapporo-list.info/shop/michisuke-anpan",
+      "source": "札幌リスト",
+      "first_seen": "2026-12-16",
       "reason": "店名・所在地・実施日を確定できない"
     },
     {
       "name": "開店・閉店 – category –",
       "url": "https://sapporo-sokuho.com/archives/category/開店・閉店",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
+      "reason": "見出しに飲食・グルメの根拠がないため要確認"
+    },
+    {
+      "name": "『札幌将棋センター棋友館』が1月9日より南9西3へ移転リニューアルオープン！",
+      "url": "https://sapporo-sokuho.com/archives/post-117831.html",
+      "source": "札幌速報",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "「ブルーポンド」が新千歳空港に常設店オープン！限定商品も登場で“北海道土産の新定番”へ",
       "url": "https://sapporo-sokuho.com/archives/post-117737.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "カプセルトイ専門店『ガチャガチャの森 インターヴィレッジ大曲店』が12月18日（金）オープン！",
       "url": "https://sapporo-sokuho.com/archives/post-117674.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "『カラオケまねきねこ 狸小路4丁目店』が12月18日（金）17:00グランドオープン！先着500組に「サクマデコドロップス」限定缶をプレゼント",
       "url": "https://sapporo-sokuho.com/archives/post-117667.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "「札幌千秋庵 本店」が12月16日(水)リニューアルオープン！新商品「餅ノースマン」をはじめ本店限定メニューを多数販売開始！",
       "url": "https://sapporo-sokuho.com/archives/post-117558.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "「札幌かに横丁」が12月14日（月）グランドオープン！各店舗で提供するメニューも判明！",
       "url": "https://sapporo-sokuho.com/archives/post-117470.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "さっぽろ東急百貨店開業時から営業してきた『水野メガネ 東急店』が12月6日をもって閉店",
       "url": "https://sapporo-sokuho.com/archives/post-117399.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "北海道2店舗目！『三枚目助五郎 東区役所前店』が12月4日（金）グランドオープン！",
       "url": "https://sapporo-sokuho.com/archives/post-117154.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "藻岩下の森に佇む隠れ家リトリート『MIIMO ristorante & retreat』が12月1日グランドオープン！",
       "url": "https://sapporo-sokuho.com/archives/post-117084.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
+      "reason": "見出しに飲食・グルメの根拠がないため要確認"
+    },
+    {
+      "name": "「e.m. 」が札幌三越で期間限定POP UP SHOPを開催！",
+      "url": "https://sapporo-sokuho.com/archives/post-117858.html",
+      "source": "札幌速報",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "関西を中心に人気のフレンチ酒場が北海道初上陸！『大衆酒場フレンチマン ココノススキノ店』が12月1日オープン！",
       "url": "https://sapporo-sokuho.com/archives/post-117069.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "近日中の開店・閉店情報",
       "url": "https://sapporo-sokuho.com/archives/post-3016.html",
       "source": "札幌速報",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.kita3jo-plaza.jp/event",
       "source": "北3条広場",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.sapporo-chikamichi.jp/event",
       "source": "チ・カ・ホ",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.sapporo-chikamichi.jp/event/detail.asp?id=11898",
       "source": "チ・カ・ホ",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.sapporo-chikamichi.jp/event/detail.asp?id=10927",
       "source": "チ・カ・ホ",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.sapporo-chikamichi.jp/event/detail.asp?id=12313",
       "source": "チ・カ・ホ",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.sapporo-chikamichi.jp/event/detail.asp?id=12155",
       "source": "チ・カ・ホ",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.sapporo-chikamichi.jp/event/detail.asp?id=11745",
       "source": "チ・カ・ホ",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "札幌三越 | 三越 店舗情報 | 三越伊勢丹公式サイト",
       "url": "https://www.mitsukoshi.mistore.jp/sapporo.html",
       "source": "札幌三越",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "SHOP & RESTAURANT",
       "url": "https://www.mitsukoshi.mistore.jp/content/mitsukoshi/mistore/sapporo/shop_search.html?category_search[]=food",
       "source": "札幌三越",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "丸井今井札幌本店 | 丸井今井 店舗情報",
       "url": "https://www.maruiimai.mistore.jp/sapporo.html",
       "source": "丸井今井",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "SHOP & RESTAURANT",
       "url": "https://www.maruiimai.mistore.jp/content/maruiimai/mistore/sapporo/shop_search.html?category_search[]=food",
       "source": "丸井今井",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "EVENT イベント",
       "url": "https://sapporofactory.jp/event",
       "source": "サッポロファクトリー",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "RESTAURANT・FOOD レストラン・フード",
       "url": "https://sapporofactory.jp/restaurantfood",
       "source": "サッポロファクトリー",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "店名・所在地・実施日を確定できない"
     },
     {
       "name": "EVENT イベント",
       "url": "https://sapporofactory.jp/event/detail/660",
       "source": "サッポロファクトリー",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "EVENT イベント",
       "url": "https://sapporofactory.jp/event/detail/669",
       "source": "サッポロファクトリー",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "ほっぺタウン",
       "url": "https://www.daimaru.co.jp/sapporo/hoppetown",
       "source": "大丸札幌 食品催事",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "",
       "url": "https://www.daimaru.co.jp/sapporo",
       "source": "大丸札幌 グルメ企画",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "SHOP NEWS",
       "url": "https://www.mitsukoshi.mistore.jp/sapporo/shops/foods/foods/shopnews_list.html",
       "source": "札幌三越 食品ニュース",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "食品（生鮮品・惣菜・和洋酒・和洋グロッサリー）",
       "url": "https://www.mitsukoshi.mistore.jp/sapporo/shops/foods/foods.html",
       "source": "札幌三越 食品ニュース",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "食品催事候補：会期の年・売場を要確認"
     },
     {
       "name": "CALENDAR",
       "url": "https://www.maruiimai.mistore.jp/sapporo/event_calendar.html",
       "source": "丸井今井 食品催事",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     },
     {
       "name": "クラシェ kuraché",
       "url": "https://kurache.com/",
       "source": "クラシェ 食品出店",
-      "first_seen": "2026-12-14",
+      "first_seen": "2026-12-16",
       "reason": "見出しに飲食・グルメの根拠がないため要確認"
     }
   ]
