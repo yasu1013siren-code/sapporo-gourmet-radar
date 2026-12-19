@@ -193,78 +193,34 @@
       "cached_at": "2026-12-16T01:00:54.981662+09:00"
     }
   ],
-  "last_run": "2026-12-18T10:14:05.283543+09:00",
+  "last_run": "2026-12-19T09:58:55.294253+09:00",
   "report": {
-    "attempted_at": "2026-12-18T10:14:05.283543+09:00",
+    "attempted_at": "2026-12-19T09:58:55.294253+09:00",
     "added": [],
     "failures": [
       {
-        "name": "全席個室 蒸しと酒 みちる 札幌駅前店",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "YOGURT WORLD COCONO SUSUKINO店",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "オリーブの丘 札幌新琴似店",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "酒とおばんざい もりおか家",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "おでんトさかな しのや～SHINOYA～ すすきの店",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "OKAGE",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "鮨 炉端居酒屋 海鮮劇場",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "炭火焼肉ホルモン札幌苑",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "ともえ鮨",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "北翠 札幌駅前店",
-        "error": "ConnectTimeout"
-      },
-      {
         "name": "札幌ラーメン 葉隠 アピア店",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "濃厚豚骨ラーメン 麺屋ひろ 札幌すすきの店",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "喫茶オニヤンマ",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "THREE",
-        "error": "ConnectTimeout"
-      },
-      {
-        "name": "キャプテンラーメン 清田店",
-        "error": "ConnectTimeout"
+        "error": "HTTPError"
       },
       {
         "name": "函館旬花 ブランチ札幌月寒店",
-        "error": "ConnectTimeout"
+        "error": "HTTPError"
       }
     ],
     "skipped": [
-      "カルディコーヒーファム 新さっぽろサンピアザ店"
+      "全席個室 蒸しと酒 みちる 札幌駅前店",
+      "YOGURT WORLD COCONO SUSUKINO店",
+      "オリーブの丘 札幌新琴似店",
+      "酒とおばんざい もりおか家",
+      "おでんトさかな しのや～SHINOYA～ すすきの店",
+      "炭火焼肉ホルモン札幌苑",
+      "カルディコーヒーファム 新さっぽろサンピアザ店",
+      "ともえ鮨",
+      "北翠 札幌駅前店",
+      "濃厚豚骨ラーメン 麺屋ひろ 札幌すすきの店",
+      "喫茶オニヤンマ",
+      "THREE",
+      "キャプテンラーメン 清田店"
     ]
   }
 }
