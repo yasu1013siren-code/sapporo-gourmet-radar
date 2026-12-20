@@ -1,6 +1,6 @@
 {
-  "last_run": "2026-12-19T09:57:27.318769+09:00",
-  "status": "success",
+  "last_run": "2026-12-20T09:16:22.597445+09:00",
+  "status": "partial",
   "items": [
     {
       "id": 1,
@@ -1328,11 +1328,11 @@
       "url": "https://www.shopship.jp/sapporo/open-close/tomoe-sushi_tanuki",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "contacts": {
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010103/1086167/",
         "source_url": "https://www.shopship.jp/sapporo/open-close/tomoe-sushi_tanuki",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-20"
       },
       "aliases": [
         227812380888883
@@ -1452,7 +1452,7 @@
       "url": "https://www.shopship.jp/sapporo/open-close/hagakure_sapporo-apia",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "aliases": [
         39158763857967
       ]
@@ -1570,11 +1570,11 @@
       "url": "https://www.shopship.jp/odori/open-close/kissa_oniyanma",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "contacts": {
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010102/1086463/",
         "source_url": "https://www.shopship.jp/odori/open-close/kissa_oniyanma",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-20"
       },
       "aliases": [
         241687796000130
@@ -1593,11 +1593,11 @@
       "url": "https://www.shopship.jp/sapporo/open-close/cq_seek_you",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "contacts": {
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010102/1024612/",
         "source_url": "https://www.shopship.jp/sapporo/open-close/cq_seek_you",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-20"
       },
       "aliases": [
         280973150348259
@@ -1634,12 +1634,12 @@
       "url": "https://www.shopship.jp/sapporo/open-close/eureka_souen",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "contacts": {
         "website_url": "https://airwater-souen.jp/restaurant/",
         "reservation_url": "https://www.hotpepper.jp/strJ004026234/",
         "source_url": "https://www.shopship.jp/sapporo/open-close/eureka_souen",
-        "checked_at": "2026-12-19"
+        "checked_at": "2026-12-20"
       },
       "aliases": [
         139364598726358
@@ -1658,7 +1658,7 @@
       "url": "https://www.shopship.jp/kiyota/open-close/captain_ramen_kiyota",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-20",
       "aliases": [
         39340890602773
       ]
@@ -1699,12 +1699,12 @@
       "url": "https://www.shopship.jp/toyohira/open-close/tsukisamu_shunka",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-13",
+      "checked_at": "2026-12-20",
       "contacts": {
         "website_url": "https://kaitensushi-tukisamu.shunka.jp/",
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010303/1086593/",
         "source_url": "https://www.shopship.jp/toyohira/open-close/tsukisamu_shunka",
-        "checked_at": "2026-12-13"
+        "checked_at": "2026-12-20"
       },
       "aliases": [
         239178278302927
@@ -1727,8 +1727,29 @@
       "aliases": [
         218229063721252
       ]
+    },
+    {
+      "id": 124374032486442,
+      "name": "はま寿司 札幌平岡店",
+      "type": "開店",
+      "date": "2026-12-10",
+      "end": "",
+      "place": "〒004-0878 北海道札幌市清田区平岡8条1-1-7",
+      "area": "札幌市内・周辺",
+      "genre": "飲食店",
+      "text": "2026-12-10の開店情報。詳細は出典を確認してください。",
+      "url": "https://www.shopship.jp/kiyota/open-close/hama-sushi-hiraoka",
+      "source": "札幌ショップス",
+      "official": false,
+      "checked_at": "2026-12-20",
+      "contacts": {
+        "website_url": "https://maps.hama-sushi.co.jp/jp/detail/6649.html",
+        "reservation_url": "https://tabelog.com/hokkaido/A0101/A010304/1086753/",
+        "source_url": "https://www.shopship.jp/kiyota/open-close/hama-sushi-hiraoka",
+        "checked_at": "2026-12-20"
+      }
     }
   ],
-  "source_success_count": 16,
+  "source_success_count": 15,
   "source_total": 16
 }
