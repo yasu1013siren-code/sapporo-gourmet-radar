@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-27T10:06:05.030841+09:00",
+  "last_run": "2026-12-28T10:48:37.627982+09:00",
   "status": "success",
   "items": [
     {
@@ -1452,7 +1452,7 @@
       "url": "https://www.shopship.jp/sapporo/open-close/hagakure_sapporo-apia",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "aliases": [
         39158763857967
       ]
@@ -1493,7 +1493,7 @@
       "url": "https://sapporo-sokuho.com/archives/post-116638.html",
       "source": "札幌速報",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "aliases": [
         227435434214203
       ]
@@ -1529,7 +1529,7 @@
       "url": "https://sapporo-sokuho.com/archives/post-116860.html",
       "source": "札幌速報",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "aliases": [
         63318652086364
       ]
@@ -1570,11 +1570,11 @@
       "url": "https://www.shopship.jp/odori/open-close/kissa_oniyanma",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "contacts": {
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010102/1086463/",
         "source_url": "https://www.shopship.jp/odori/open-close/kissa_oniyanma",
-        "checked_at": "2026-12-27"
+        "checked_at": "2026-12-28"
       },
       "aliases": [
         241687796000130
@@ -1593,11 +1593,11 @@
       "url": "https://www.shopship.jp/sapporo/open-close/cq_seek_you",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "contacts": {
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010102/1024612/",
         "source_url": "https://www.shopship.jp/sapporo/open-close/cq_seek_you",
-        "checked_at": "2026-12-27"
+        "checked_at": "2026-12-28"
       },
       "aliases": [
         280973150348259
@@ -1634,12 +1634,12 @@
       "url": "https://www.shopship.jp/sapporo/open-close/eureka_souen",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "contacts": {
         "website_url": "https://airwater-souen.jp/restaurant/",
         "reservation_url": "https://www.hotpepper.jp/strJ004026234/",
         "source_url": "https://www.shopship.jp/sapporo/open-close/eureka_souen",
-        "checked_at": "2026-12-27"
+        "checked_at": "2026-12-28"
       },
       "aliases": [
         139364598726358
@@ -1658,7 +1658,7 @@
       "url": "https://www.shopship.jp/kiyota/open-close/captain_ramen_kiyota",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "aliases": [
         39340890602773
       ]
@@ -1723,7 +1723,7 @@
       "url": "https://sapporo-sokuho.com/archives/post-117784.html",
       "source": "札幌速報",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "aliases": [
         218229063721252
       ]
@@ -1741,12 +1741,12 @@
       "url": "https://www.shopship.jp/kiyota/open-close/hama-sushi-hiraoka",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "contacts": {
         "website_url": "https://maps.hama-sushi.co.jp/jp/detail/6649.html",
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010304/1086753/",
         "source_url": "https://www.shopship.jp/kiyota/open-close/hama-sushi-hiraoka",
-        "checked_at": "2026-12-27"
+        "checked_at": "2026-12-28"
       },
       "aliases": [
         124374032486442
@@ -1765,11 +1765,11 @@
       "url": "https://www.shopship.jp/sapporo/open-close/pannonaruki",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "contacts": {
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010202/1062525/",
         "source_url": "https://www.shopship.jp/sapporo/open-close/pannonaruki",
-        "checked_at": "2026-12-27"
+        "checked_at": "2026-12-28"
       },
       "aliases": [
         227369613584197
@@ -1788,15 +1788,35 @@
       "url": "https://www.shopship.jp/teine/open-close/teineramen29tama-2",
       "source": "札幌ショップス",
       "official": false,
-      "checked_at": "2026-12-27",
+      "checked_at": "2026-12-28",
       "contacts": {
         "reservation_url": "https://tabelog.com/hokkaido/A0101/A010203/1083826/",
         "source_url": "https://www.shopship.jp/teine/open-close/teineramen29tama-2",
-        "checked_at": "2026-12-27"
+        "checked_at": "2026-12-28"
       },
       "aliases": [
         189348847961450
       ]
+    },
+    {
+      "id": 68825684104651,
+      "name": "海鮮めし 海乃主",
+      "type": "開店",
+      "date": "2026-12-15",
+      "end": "",
+      "place": "〒060-0052 北海道札幌市中央区南二条東1-1-19 ロベージ 2F",
+      "area": "札幌中心部",
+      "genre": "飲食店",
+      "text": "2026-12-15の開店情報。詳細は出典を確認してください。",
+      "url": "https://www.shopship.jp/sapporo/open-close/uminonushi1215",
+      "source": "札幌ショップス",
+      "official": false,
+      "checked_at": "2026-12-28",
+      "contacts": {
+        "reservation_url": "https://tabelog.com/hokkaido/A0101/A010102/1086452/",
+        "source_url": "https://www.shopship.jp/sapporo/open-close/uminonushi1215",
+        "checked_at": "2026-12-28"
+      }
     }
   ],
   "source_success_count": 16,

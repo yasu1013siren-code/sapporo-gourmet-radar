@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-27T10:06:05.030841+09:00",
+  "attempted_at": "2026-12-28T10:48:37.627982+09:00",
   "sources": [
     {
       "source": "sapporo-inshoku（原記事再確認）",
@@ -68,6 +68,6 @@
     }
   ],
   "successful_sources": 16,
-  "accepted_details": 11,
-  "pending": 130
+  "accepted_details": 12,
+  "pending": 129
 }
