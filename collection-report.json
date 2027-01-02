@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2027-01-01T11:18:42.375611+09:00",
+  "attempted_at": "2027-01-02T11:19:34.606068+09:00",
   "sources": [
     {
       "source": "sapporo-inshoku（原記事再確認）",
       "ok": true,
-      "discovered_links": 2
+      "discovered_links": 0
     },
     {
       "source": "札幌リスト",
@@ -68,6 +68,6 @@
     }
   ],
   "successful_sources": 16,
-  "accepted_details": 12,
+  "accepted_details": 11,
   "pending": 131
 }
